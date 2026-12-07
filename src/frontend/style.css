@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; background: #f2f4f8; display: flex; justify-content: center; padding-top: 50px; }
+.card { background: #fff; padding: 24px; border-radius: 8px; width: 340px; box-shadow: 0 2px 8px rgba(0,0,0,.1); }
+.card.wide { width: 600px; }
+input, select, textarea, button { display: block; width: 100%; margin: 8px 0; padding: 8px; box-sizing: border-box; }
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+th, td { border: 1px solid #ccc; padding: 6px; text-align: left; }
+.error { color: #c0392b; }
+.ok { color: #1e8449; }
