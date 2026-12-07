@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PSCRTS - Complaint</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="initComplaintPage()">
+  <div class="card wide">
+    <h2>Submit a Complaint</h2>
+    <select id="category"></select>
+    <textarea id="description" rows="4" placeholder="Describe the problem"></textarea>
+    <button onclick="submitComplaint()">Submit</button>
+    <p id="msg"></p>
+    <h3 id="track">My Complaints</h3>
+    <table id="list"><tr><th>ID</th><th>Category</th><th>Description</th><th>Status</th></tr></table>
+    <a href="dashboard.html">Back to services</a>
+  </div>
+  <script src="auth.js"></script>
+  <script src="complaints.js"></script>
+  <script>requireLogin();</script>
+</body>
+</html>
