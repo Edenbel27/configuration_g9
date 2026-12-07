@@ -1,0 +1,9 @@
+{
+  "users": [
+    { "id": 1, "username": "citizen1", "password": "demo123", "role": "citizen" }
+  ],
+  "categories": ["Water Supply", "Electricity", "Road Maintenance", "Waste Collection"],
+  "complaints": [
+    { "id": "C-001", "category": "Road Maintenance", "description": "Pothole near the main junction", "status": "In Progress" }
+  ]
+}
